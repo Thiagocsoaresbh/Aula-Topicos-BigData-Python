@@ -21,3 +21,7 @@ Este repositório contém exemplos simples para ilustrar conceitos de **Big Data
    python exemplo_texto.py
    python exemplo_pyspark.py
    ```
+4. Caso de erro para o pyspark:
+   ```bash
+   pip install pyspark-stubs
+   ```
